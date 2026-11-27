@@ -7,3 +7,6 @@ path=(
     $HOMEBREW_PREFIX/sbin
     $path
 )
+# >>> mise:activate >>> managed by mise — do not edit between markers
+eval "$(mise activate zsh --shims)"
+# <<< mise:activate <<<
