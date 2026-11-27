@@ -51,7 +51,7 @@ k() {
         cs) claude --dangerously-skip-permissions --resume "$@" ;;
         *)
             echo "usage: k {k|ks|c|cs} [args...]" >&2
-            echo "  k   kiro-cli chat (trusted)    ks  kiro-cli session picker" >&2
+            echo "  k   kiro-cli chat (trusted)    ks  kiro-cli session dashboard" >&2
             echo "  c   claude (skip permissions)  cs  claude session picker" >&2
             return 1
             ;;
