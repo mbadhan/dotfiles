@@ -1,0 +1,1 @@
+/Users/msbadhan/.local/share/main/zsh/.zprofile
