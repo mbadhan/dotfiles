@@ -41,29 +41,19 @@ export PATH="$HOME/.aim/mcp-servers:$PATH"
 
 
 k() {
-    local cmd="$1"
-    shift
+    local sub="$1"
+    (( $# )) && shift
 
-    SELECT=false
-    FLAGS=""
-    case "$1" in 
-        k*)
-            FLAGS="--trust-all-tools --trust-workspace"
-            ;;
-        ks)
-            FLAGS="--session"
-            ;;
-        c)
-            FLAGS="--dangerously-skip-permissions"
-            ;;
-        cs)
-            FLAGS=""
-            ;;
+    case "$sub" in
+        k)  kiro-cli chat --trust-all-tools --trust-workspace "$@" ;;
+        ks) kiro-cli chat --trust-all-tools --trust-workspace --resume-picker "$@" ;;
+        c)  claude --dangerously-skip-permissions "$@" ;;
+        cs) claude --dangerously-skip-permissions --resume "$@" ;;
         *)
-            exit 1;
+            echo "usage: k {k|ks|c|cs} [args...]" >&2
+            echo "  k   kiro-cli chat (trusted)    ks  kiro-cli session picker" >&2
+            echo "  c   claude (skip permissions)  cs  claude session picker" >&2
+            return 1
             ;;
     esac
-
-    
-
 }
