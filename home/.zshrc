@@ -38,3 +38,8 @@ eval "$($HOME/.local/bin/mise activate zsh)"
 (( ${+ZPROF} )) && zprof
 # Added by AIM CLI
 export PATH="$HOME/.aim/mcp-servers:$PATH"
+
+
+k() {
+
+}
