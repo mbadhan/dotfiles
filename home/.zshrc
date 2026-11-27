@@ -41,5 +41,29 @@ export PATH="$HOME/.aim/mcp-servers:$PATH"
 
 
 k() {
+    local cmd="$1"
+    shift
+
+    SELECT=false
+    FLAGS=""
+    case "$1" in 
+        k*)
+            FLAGS="--trust-all-tools --trust-workspace"
+            ;;
+        ks)
+            FLAGS="--session"
+            ;;
+        c)
+            FLAGS="--dangerously-skip-permissions"
+            ;;
+        cs)
+            FLAGS=""
+            ;;
+        *)
+            exit 1;
+            ;;
+    esac
+
+    
 
 }
