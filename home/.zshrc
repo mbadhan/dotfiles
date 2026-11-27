@@ -46,7 +46,7 @@ k() {
 
     case "$sub" in
         k)  kiro-cli chat --trust-all-tools --trust-workspace "$@" ;;
-        ks) kiro-cli chat --trust-all-tools --trust-workspace --resume-picker "$@" ;;
+        ks) kiro-cli chat --trust-all-tools --trust-workspace --sessions "$@" ;;
         c)  claude --dangerously-skip-permissions "$@" ;;
         cs) claude --dangerously-skip-permissions --resume "$@" ;;
         *)
