@@ -3,6 +3,7 @@ eval "$(brew shellenv)"
 
 path=(
     $HOME/.local/bin
+    $HOME/.toolbox/bin
     $HOMEBREW_PREFIX/bin
     $HOMEBREW_PREFIX/sbin
     $path
